@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+@import 'animate.css';
+
+:root {
+  --bs-primary: #B4B998;
+
+  --bs-light: #F5F4EF;
+  
+  --bs-secondary: #5A3E37;
+
+  --bs-tertiary: #CCAC85;
+}
+
+nav {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bs-primary);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--bs-secondary);
+}
+
+.nav-link {
+    text-transform: uppercase;
+    color: var(--bs-secondary);
+}
+
+#hero {
+    height: 500px;
+    background-image: url(../images/hero-home.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#hero #content {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    margin: auto;
+    padding-top: 150px;
+}
+
+#hero h1 {
+    text-transform: uppercase;
+    font-weight: bold;
+    color: var(--bs-secondary);
+}
+
+#hero p {
+    font-weight: bold;
+}
+
+#hero button {
+   background-color: var(--bs-secondary); 
+   color: var(--bs-light);
+   font-family: "Poppins", sans-serif;
+   border: none;
+   padding: 10px 10px;
+}
+
+#menu {
+    font-family: "Poppins", sans-serif;
+    margin: auto;
+    background-color: var(--bs-light);
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#menu h3 {
+    color: var(--bs-secondary);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+#menu p {
+    padding-right: 100px;
+}
+
+#menu button {
+   color: var(--bs-light);
+   font-family: "Poppins", sans-serif;
+   border: none;
+   padding: 10px 10px;
+   background-color: var(--bs-tertiary);
+}
+
+#menu img {
+    width: 600px;
+}
+
+#hightea {
+    font-family: "Poppins", sans-serif;
+    margin: auto;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#hightea h3 {
+    color: var(--bs-secondary);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+#hightea p {
+    padding-right: 100px;
+}
+
+#hightea button {
+    color: var(--bs-light);
+   font-family: "Poppins", sans-serif;
+   border: none;
+   padding: 10px 10px;
+   background-color: var(--bs-tertiary);
+}
+
+#hightea img {
+    width: 600px;
+}
+
+#gallery {
+    background-color: var(--bs-light);
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#gallery h3 {
+    color: var(--bs-secondary);
+    text-transform: uppercase;
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+
+#gallery img {
+    width: 300px;
+    height: auto;
+    padding-bottom: 20px;
+}
+
+#gallery button {
+    color: var(--bs-light);
+   font-family: "Poppins", sans-serif;
+   border: none;
+   padding: 10px 10px;
+   background-color: var(--bs-primary);
+}
+
+footer {
+    background-color: var(--bs-tertiary);
+    font-family: "Poppins", sans-serif;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding-top: 10px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer ul li {
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+#menuhero {
+    height: 500px;
+    background-image: url(../images/menu-hero.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#menuhero #content {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    margin: auto;
+    padding-top: 150px;
+}
+
+#menuhero h1 {
+    text-transform: uppercase;
+    font-weight: bold;
+    color: var(--bs-secondary);
+}
+
+#menuhero p {
+    font-weight: bold;
+}
+
+#menuhero button {
+   background-color: var(--bs-secondary); 
+   color: var(--bs-light);
+   font-family: "Poppins", sans-serif;
+   border: none;
+   padding: 10px 10px;
+}
+
+#menu-menu {
+    font-family: "Poppins", sans-serif;
+    padding-bottom: 30px;
+}
+
+#menu-menu h2 {
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--bs-primary);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#menu-menu h3 {
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--bs-secondary);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#menu-menu .card {
+    background-color: var(--bs-light);
+    padding: 10px;
+    text-align: center;
+}
+
+#menu-menu .card h5 {
+    color: var(--bs-secondary);
+    font-weight: bold;
+}
+
+#menu-menu .card .btn {
+    color: var(--bs-light);
+   font-family: "Poppins", sans-serif;
+   border: none;
+   padding: 10px 10px;
+   background-color: var(--bs-tertiary);
+}
+
+#hightea-menu {
+    background-color: var(--bs-light);
+    font-family: "Poppins", sans-serif;
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+#hightea-menu h3 {
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--bs-secondary);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: left;
+}
+
+#hightea-menu .card h5 {
+    color: var(--bs-secondary);
+    font-weight: bold;
+}
+
+#hightea-menu .d-flex {
+    padding-bottom: 20px;
+}
+
+#hightea-menu .btn {
+    color: var(--bs-light);
+   font-family: "Poppins", sans-serif;
+   border: none;
+   padding: 10px 10px;
+   background-color: var(--bs-primary);
+}
+
+#table-bookings {
+    font-family: "Poppins", sans-serif;
+}
+
+#table-bookings h2 {
+    color: var(--bs-primary);
+    text-transform: uppercase;
+    font-weight: bold;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#table-bookings h3 {
+    color: var(--bs-secondary);
+    text-transform: uppercase;
+    font-weight: bold;
+    padding-top: 30px;
+    padding-bottom: 10px;
+}
+
+#table-bookings p {
+    border: 2px solid black;
+    padding: 5px;
+}
+
+#table-bookings #description {
+    border: none;
+}
+
+#table-bookings img {
+    width: 600px;
+}
+
+#table-bookings:nth-of-type(2) {
+    background-color: var(--bs-light);
+}
+
+#table-bookings button {
+     color: var(--bs-light);
+   font-family: "Poppins", sans-serif;
+   border: none;
+   padding: 10px 10px;
+   background-color: var(--bs-tertiary);
+}
+
+#table-bookings img {
+    padding-top: 30px;
+}
+
+
